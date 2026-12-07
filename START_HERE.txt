@@ -1,0 +1,9 @@
+TRELLIS LEAD FINDER 1.0
+
+1. Read README.md (local Windows + free private Streamlit cloud deployment).
+2. Windows: double-click START_WINDOWS.bat, or deploy app.py to Streamlit Community Cloud.
+3. Select state, city and categories. Import authorised lists or discover OpenStreetMap candidates.
+4. Apply filters, inspect candidates and extract permitted website evidence.
+5. Export the two CSV files and use Trellis Lead Intelligence OS V2.0 for final qualification.
+
+This is not a live Houzz or Google Maps scraper. Cloud deployment and live source access have not been tested here.
